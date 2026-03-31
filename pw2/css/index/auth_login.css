@@ -1,0 +1,132 @@
+.auth-shell {
+		max-width: 760px;
+	}
+
+	.auth-card {
+		border: 1px solid rgba(10, 47, 107, 0.14);
+		border-radius: 22px;
+		background: rgba(255, 255, 255, 0.94);
+		box-shadow: 0 24px 44px rgba(16, 35, 63, 0.08);
+	}
+
+	.auth-icon {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 4rem;
+		height: 4rem;
+		border-radius: 1rem;
+		background: #eaf1fb;
+		border: 1px solid rgba(13, 110, 253, 0.18);
+		color: #224b93;
+	}
+
+	.auth-icon svg {
+		width: 1.5rem;
+		height: 1.5rem;
+		fill: currentColor;
+	}
+
+	.auth-title {
+		font-size: clamp(2rem, 4vw, 2.65rem);
+		line-height: 1.1;
+		font-weight: 800;
+		color: #1d3f7e;
+		letter-spacing: 0.01em;
+	}
+
+	.auth-subtitle {
+		color: #5e7391;
+		font-size: 1rem;
+	}
+
+	.auth-label {
+		display: flex;
+		align-items: center;
+		gap: 0.45rem;
+		font-size: 1.05rem;
+		font-weight: 600;
+		color: #21447f;
+		margin-bottom: 0.55rem;
+	}
+
+	.auth-label svg {
+		width: 1.05rem;
+		height: 1.05rem;
+		fill: currentColor;
+	}
+
+	.auth-input {
+		height: 3.65rem;
+		font-size: 1.1rem;
+		border-radius: 0.75rem;
+		border: 1px solid rgba(33, 68, 127, 0.2);
+		background: rgba(255, 255, 255, 0.94);
+		padding-left: 1rem;
+	}
+
+	.auth-input:focus {
+		border-color: rgba(13, 110, 253, 0.45);
+		box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.14);
+	}
+
+	.auth-password-wrap {
+		display: flex;
+		align-items: stretch;
+	}
+
+	.auth-password-wrap .auth-input {
+		border-top-right-radius: 0;
+		border-bottom-right-radius: 0;
+		border-right: none;
+	}
+
+	.auth-toggle {
+		min-width: 6.6rem;
+		border: 1px solid rgba(33, 68, 127, 0.2);
+		border-left: 1px solid rgba(33, 68, 127, 0.2);
+		border-top-right-radius: 0.75rem;
+		border-bottom-right-radius: 0.75rem;
+		background: #eef3fa;
+		color: #224b93;
+		font-weight: 700;
+		font-size: 1.05rem;
+	}
+
+	.auth-toggle:hover,
+	.auth-toggle:focus {
+		background: #e2ebf8;
+		color: #1d3f7e;
+	}
+
+	.auth-submit {
+		height: 3.75rem;
+		font-size: 1.25rem;
+		font-weight: 700;
+		border-radius: 0.85rem;
+	}
+
+	.auth-hint {
+		color: #5b7090;
+		font-size: 0.92rem;
+	}
+
+	.auth-register {
+		font-size: 1.05rem;
+		color: #4e6586;
+	}
+
+	.auth-register a {
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	@media (max-width: 576px) {
+		.auth-submit {
+			font-size: 1.2rem;
+		}
+
+		.auth-register {
+			font-size: 1.15rem;
+		}
+	}

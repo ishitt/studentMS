@@ -1,0 +1,40 @@
+.profile-hero {
+		background: linear-gradient(120deg, #f3f8ff, #ffffff);
+		border: 1px solid #cfe0f7;
+		border-radius: 16px;
+	}
+
+	.profile-avatar-lg {
+		width: 7.2rem;
+		height: 7.2rem;
+		border-radius: 999px;
+		border: 3px solid #dce9fb;
+		object-fit: cover;
+		background: #eef4ff;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		font-weight: 700;
+		font-size: 2rem;
+		color: #1d4ed8;
+	}
+
+	.profile-meta-label {
+		font-size: 0.75rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: #64748b;
+		font-weight: 700;
+	}
+
+	.profile-meta-value {
+		font-size: 0.98rem;
+		font-weight: 600;
+		color: #10223d;
+	}
+
+	.profile-section {
+		background: #fbfdff;
+		border: 1px solid #d7e5f7;
+		border-radius: 14px;
+	}
